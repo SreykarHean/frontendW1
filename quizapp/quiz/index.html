@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Specific styles to match the image layout */
+        .home-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .home-image {
+            max-width: 500px;
+            width: 100%;
+            margin-top: 40px;
+            border-radius: 12px;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        /* Overriding nav for the logo alignment seen in the image */
+        nav {
+            justify-content: space-between;
+            padding: 10px 50px;
+            box-sizing: border-box;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo-section">
+            <img src="https://cdn-icons-png.flaticon.com/512/3209/3209265.png" width="30" alt="Logo"> 
+            Quiz App
+        </div>
+        <div class="nav-links">
+            <a href="Edit/edit.html">Edit quiz</a>
+            <a href="Play/play.html">Play quiz</a>
+        </div>
+    </nav>
+
+    <div class="home-container">
+        <img src="/image/download (18).jpg" alt="Quiz Brain Illustration" class="home-image">
+    </div>
+
+</body>
+</html>

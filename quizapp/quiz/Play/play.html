@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Quiz - Play</title>
+    <link rel="stylesheet" href="../style.css" />
+    <script defer src="play.js"></script>
+  </head>
+  <body>
+    <!-- Navigation -->
+ <nav>
+  <div class="logo">
+    <img src="https://cdn-icons-png.flaticon.com/512/3209/3209265.png" width="25" alt="Logo">
+    Quiz App
+  </div>
+  <div class="nav-links">
+    <a href="../index.html">Home</a>
+    <a href="play.html" class="active">Play</a>
+    <a href="../Edit/edit.html">Edit</a>
+  </div>
+</nav>
+
+    <!-- Start View -->
+    <div id="start">
+      <button id="start-btn">Start Quiz!</button>
+    </div>
+
+    <!-- Quiz View -->
+    <div id="quiz" style="display: none;">
+      <!-- Progress Bar -->
+      <div id="progress-container">
+        <div id="progress-bar"></div>
+      </div>
+
+      <!-- Question -->
+      <div id="question">Question text will appear here</div>
+
+      <!-- Choices -->
+      <div id="choices">
+        <div class="choice" id="A" onclick="onPlayerSubmit('A')">Choice A</div>
+        <div class="choice" id="B" onclick="onPlayerSubmit('B')">Choice B</div>
+        <div class="choice" id="C" onclick="onPlayerSubmit('C')">Choice C</div>
+        <div class="choice" id="D" onclick="onPlayerSubmit('D')">Choice D</div>
+      </div>
+    </div>
+
+    <!-- Score View -->
+    <div id="scoreContainer" style="display: none;"></div>
+  </body>
+</html>

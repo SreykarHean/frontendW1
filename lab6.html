@@ -1,0 +1,24 @@
+<div id="card">
+  <h3 id="user-name"></h3>
+  <p id="user-role"></p>
+</div>
+<button id="promote-btn">Promote to Admin</button>
+
+<script>
+  let user = { name: 'Sok', role: 'Student' };
+  const nameEl = document.querySelector('#user-name');
+  const roleEl = document.querySelector('#user-role');
+  const promoteBtn = document.querySelector('#promote-btn');
+
+  function render() {
+    nameEl.textContent = user.name;
+    roleEl.textContent = user.role;
+  }
+
+  promoteBtn.addEventListener('click', () => {
+    user.role = 'Admin';
+    render();
+  });
+
+  render();
+</script>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lab 1.5 Light Switch</title>
+</head>
+<body>
+  <div id="room" style="width:200px; height:200px; border:1px solid black;"></div>
+  <button id="switch-btn">Light Switch</button>
+  <p id="status-text">Lights are ON</p>
+
+  <script>
+    let isLightOn = true;
+
+    const room = document.getElementById("room");
+    const statusText = document.getElementById("status-text");
+    const switchBtn = document.getElementById("switch-btn");
+
+    function render() {
+      if (isLightOn) {
+        room.style.backgroundColor = "white";
+        statusText.textContent = "Lights are ON";
+        statusText.style.color = "black";
+      } else {
+        room.style.backgroundColor = "black";
+        statusText.textContent = "Lights are OFF";
+        statusText.style.color = "white";
+      }
+    }
+
+    switchBtn.addEventListener("click", () => {
+      isLightOn = !isLightOn; // toggle
+      render();
+    });
+
+    // Initial render so the UI matches the variable
+    render();
+  </script>
+</body>
+</html>

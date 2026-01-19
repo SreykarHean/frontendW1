@@ -1,0 +1,17 @@
+<ul id="fruit-list"></ul>
+
+<script>
+  const fruits = ['Apple', 'Banana', 'Orange', 'Mango'];
+  const fruitList = document.querySelector('#fruit-list');
+
+  function renderFruits() {
+    fruitList.innerHTML = '';
+    for (const fruit of fruits) {
+      const li = document.createElement('li');
+      li.textContent = fruit;
+      fruitList.appendChild(li);
+    }
+  }
+
+  renderFruits();
+</script>

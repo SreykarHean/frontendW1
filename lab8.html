@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 1.8</title>
+</head>
+<body>
+
+    <input type="text" id="new-fruit">
+    <button id="add-btn">Add Fruit</button>
+
+    <ul id="fruit-list"></ul>
+
+<script>
+    // 1. Start with the same array from Exercise 7
+    let fruits = ["Apple", "Banana", "Orange", "Mango"];
+
+    const fruitList = document.getElementById("fruit-list");
+    const input = document.getElementById("new-fruit");
+    const addBtn = document.getElementById("add-btn");
+
+    // 2. Render function (same as Exercise 7)
+    function renderFruits() {
+        fruitList.innerHTML = "";   // clear list first
+
+        for (let fruit of fruits) {
+            const li = document.createElement("li");
+            li.textContent = fruit;
+            fruitList.appendChild(li);
+        }
+    }
+
+    // 3. Button click logic
+    addBtn.addEventListener("click", function () {
+        const newFruit = input.value;   // get text from input
+
+        fruits.push(newFruit);         // add to array
+        renderFruits();                // redraw the list
+
+        input.value = "";              // clear input box
+    });
+
+    // 4. Initial render
+    renderFruits();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 1.10</title>
+</head>
+<body>
+
+<input type="text" id="search-input" placeholder="Search item...">
+<ul id="items-list"></ul>
+
+<script>
+    //Data
+    let items = ["Book", "Pen", "Pencil", "Paper", "Backpack"];
+
+    const input = document.getElementById("search-input");
+    const list = document.getElementById("items-list");
+
+    //Renderfunction with filter
+    function render(filterText) {
+        list.innerHTML = "";
+
+        const filteredItems = items.filter(item =>
+            item.toLowerCase().includes(filterText.toLowerCase())
+        );
+
+        for (let item of filteredItems) {
+            const li = document.createElement("li");
+            li.textContent = item;
+            list.appendChild(li);
+        }
+    }
+
+    //for live search
+    input.addEventListener("input", () => {
+        render(input.value);
+    });
+
+    //Initial rende
+    render("");
+</script>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Edit Quiz</title>
+    <link rel="stylesheet" href="../style.css" />
+    <script defer src="edit.js"></script>
+  </head>
+  <body>
+    <!-- Navigation -->
+  <nav>
+  <div class="logo">
+    <img src="https://cdn-icons-png.flaticon.com/512/3209/3209265.png" width="25" alt="Logo">
+    Quiz App
+  </div>
+  <div class="nav-links">
+    <a href="../index.html">Home</a>
+    <a href="../Play/play.html">Play</a>
+    <a href="edit.html" class="active">Edit</a>
+  </div>
+</nav>
+
+    <!-- Editor View -->
+    <div id="questions-list"></div>
+    <button id="addBtn">Add Question</button>
+
+    <!-- Modal -->
+    <div id="modal-container" style="display: none;">
+      <div id="quiz-modal">
+        <div id="modal-header">Create new question</div>
+        <div class="modal-body">
+          <label><b>Title</b></label>
+          <input type="text" id="modal-title" placeholder="Question title" />
+
+          <label><b>Answers</b></label>
+          <input type="text" id="modal-A" placeholder="Answer A" />
+          <input type="text" id="modal-B" placeholder="Answer B" />
+          <input type="text" id="modal-C" placeholder="Answer C" />
+          <input type="text" id="modal-D" placeholder="Answer D" />
+
+          <label><b>Correct Answer</b></label>
+          <select id="modal-correct">
+            <option value="A">A</option>
+            <option value="B">B</option>
+            <option value="C">C</option>
+            <option value="D">D</option>
+          </select>
+        </div>
+        <div class="modal-footer">
+          <button onclick="closeModal()">Cancel</button>
+          <button id="modal-save-btn">Create</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
